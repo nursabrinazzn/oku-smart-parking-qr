@@ -1,0 +1,39 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "oku-parking-system-5ad0e",
+          "appId": "1:657104467540:android:77ba6fed955a90f9ee9fc1",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "oku-parking-system-5ad0e",
+          "configurations": {
+            "android": "1:657104467540:android:77ba6fed955a90f9ee9fc1",
+            "ios": "1:657104467540:ios:82b2f0525e0377c0ee9fc1",
+            "macos": "1:657104467540:ios:82b2f0525e0377c0ee9fc1",
+            "web": "1:657104467540:web:7bba0e1594e0df93ee9fc1",
+            "windows": "1:657104467540:web:7cae862b42b70db9ee9fc1"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
